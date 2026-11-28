@@ -58,7 +58,7 @@ public class tierscript : MonoBehaviour
     public void MachMathe()
     {
         name = namestuffr.text;
-        cooldown = basiscooldown+number1r.das.cooldown+number2r.das.cooldown+sideeffect1r.das.cooldown+sideeffect2r.das.cooldown+sideeffect3r.das.cooldown+sideeffect4r.das.cooldown+number3r.das.cooldown+number4r.das.cooldown+number5r.das.cooldown+number6r.das.cooldown+multiplier1r.das.cooldown;
+        cooldown = 0;
         maineffect = null;
         multiplier1 = 0;
         mainstrength = 0;

@@ -13,6 +13,7 @@ public class MainMagicUIScript : MonoBehaviour
     public SpellBuildScript builder;
     public GameObject inventorylist;
     public GameObject SpellUI;
+    [System.Serializable]
     public class Spell
     {
         public List<string> effects;
@@ -35,7 +36,7 @@ public class MainMagicUIScript : MonoBehaviour
     void Start()
     {
         uiman = GameObject.Find("Player").GetComponent<playermovement>(); 
-        builder = GameObject.Find("SpellBuildUi").GetComponent<SpellBuildScript>();
+        
     }
 
     // Update is called once per frame

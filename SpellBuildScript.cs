@@ -93,6 +93,7 @@ public class SpellBuildScript : MonoBehaviour
     public void SpellSpeichern()
     {
         tierscript tier = currentier.GetComponent<tierscript>();
+        tier.MachMathe();
         MainMagicUIScript.Spell  newone = new MainMagicUIScript.Spell(new List<string>(),new List<int>(),"",0f,0);
         newone.name = tier.name;
         newone.effects.Add(tier.maineffectr.das.name);
