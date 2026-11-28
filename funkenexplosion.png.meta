@@ -1,0 +1,436 @@
+fileFormatVersion: 2
+guid: e55964576d6a3bce7885e9c60b997f72
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2057544589455769949
+    second: funkenexplosion_0
+  - first:
+      213: 5258898397585726318
+    second: funkenexplosion_1
+  - first:
+      213: -2545551516329709314
+    second: funkenexplosion_2
+  - first:
+      213: 8182354111459222502
+    second: funkenexplosion_3
+  - first:
+      213: -9146426802810741978
+    second: funkenexplosion_4
+  - first:
+      213: -650786393521623421
+    second: funkenexplosion_5
+  - first:
+      213: 5326367748681639812
+    second: funkenexplosion_6
+  - first:
+      213: 7814177195181722658
+    second: funkenexplosion_7
+  - first:
+      213: -7070307150619189876
+    second: funkenexplosion_8
+  - first:
+      213: -6240529720332223383
+    second: funkenexplosion_9
+  - first:
+      213: -1488233254122062831
+    second: funkenexplosion_10
+  - first:
+      213: 5200026831755553652
+    second: funkenexplosion_11
+  - first:
+      213: -8136290718606571140
+    second: funkenexplosion_12
+  - first:
+      213: 7316842647151213186
+    second: funkenexplosion_13
+  - first:
+      213: -4696813771986986975
+    second: funkenexplosion_14
+  - first:
+      213: -4133160189824977467
+    second: funkenexplosion_15
+  - first:
+      213: -3776247418327285722
+    second: funkenexplosion_16
+  - first:
+      213: 6026258216337453441
+    second: funkenexplosion_17
+  - first:
+      213: 5640695276865541283
+    second: funkenexplosion_18
+  - first:
+      213: -2468979468057063706
+    second: funkenexplosion_19
+  - first:
+      213: -954571091780358651
+    second: funkenexplosion_20
+  - first:
+      213: 8443334789291907203
+    second: funkenexplosion_21
+  - first:
+      213: 5589442827813743529
+    second: funkenexplosion_22
+  - first:
+      213: 701585170733873793
+    second: funkenexplosion_23
+  - first:
+      213: -3401457679749568054
+    second: funkenexplosion_24
+  - first:
+      213: 5228095825488757229
+    second: funkenexplosion_25
+  - first:
+      213: 7200810334950973099
+    second: funkenexplosion_26
+  - first:
+      213: -5558798198948471914
+    second: funkenexplosion_27
+  - first:
+      213: 6768511816402148493
+    second: funkenexplosion_28
+  - first:
+      213: 2134857830165538782
+    second: funkenexplosion_29
+  - first:
+      213: 551089970801800993
+    second: funkenexplosion_30
+  - first:
+      213: 7831123521950030441
+    second: funkenexplosion_31
+  - first:
+      213: 7318965709596088478
+    second: funkenexplosion_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: funkenexplosion_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51c90c17eddd8c10800000000000000
+      internalID: 2057544589455769949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: funkenexplosion_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bd7f1da3c5bf840800000000000000
+      internalID: 5258898397585726318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: funkenexplosion_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0f5bff1626cacd0800000000000000
+      internalID: -2545551516329709314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: funkenexplosion_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3ebff56bf8d8170800000000000000
+      internalID: 8182354111459222502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: funkenexplosion_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b9a5e584d511180800000000000000
+      internalID: -9146426802810741978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: funkenexplosion_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e6c7d1931f7f6f0800000000000000
+      internalID: -650786393521623421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: funkenexplosion_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48724434f3f0be940800000000000000
+      internalID: 5326367748681639812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: funkenexplosion_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22cc3caf1c8817c60800000000000000
+      internalID: 7814177195181722658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: funkenexplosion_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d507a4b1931ed90800000000000000
+      internalID: -7070307150619189876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0a752a1be560a7e13bc7a948984f0102
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      funkenexplosion_0: 2057544589455769949
+      funkenexplosion_1: 5258898397585726318
+      funkenexplosion_2: -2545551516329709314
+      funkenexplosion_3: 8182354111459222502
+      funkenexplosion_4: -9146426802810741978
+      funkenexplosion_5: -650786393521623421
+      funkenexplosion_6: 5326367748681639812
+      funkenexplosion_7: 7814177195181722658
+      funkenexplosion_8: -7070307150619189876
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

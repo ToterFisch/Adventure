@@ -15,19 +15,20 @@ public class uiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerExitHan
     public GameObject lastlastparent;
     public GameObject lastparent;
     public GameObject nextparent;
-    
+    public Image bild;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        bild = this.gameObject.GetComponent<Image>();
         builder = GameObject.Find("SpellBuildUi").GetComponent<SpellBuildScript>();
 //        mainmage = GameObject.Find("MainMagicUIMenu").GetComponent<MainMagicUIScript>();
         lastparent = builder.effectinvcontent;
         Debug.Log(builder.effectinvcontent);
         Debug.Log(lastparent);
         mouseon = false;
-        das.type = "effect";
+        //das.type = "effect";     forgot this line existed and was confused...
         Debug.Log(das.type);
+        bild.sprite = das.image;
     }
     
     // Update is called once per frame
@@ -44,7 +45,7 @@ public class uiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerExitHan
             if (Input.GetMouseButtonUp(0)) 
             {
                 transform.SetParent(lastparent.transform);
-                if (lastparent.CompareTag("position"))
+                if (lastparent.transform.CompareTag("position"))
                 {
                     effectpossscript scripti = lastparent.GetComponent<effectpossscript>();
                     scripti.das = das;
@@ -54,6 +55,7 @@ public class uiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerExitHan
         }
         
     }
+    //there is a bug that if you hover over an effectposition and a number position at the same time it breacks the drag and drop needs fix! anyway i dont want to
     public void OnPointerEnter(PointerEventData eventData)
     {
         mouseon = true;
@@ -72,16 +74,21 @@ public class uiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerExitHan
             Debug.Log(das.type);
             Debug.Log(collision.gameObject.GetComponent<effectpossscript>().type);
             if(collision.gameObject.GetComponent<effectpossscript>().type == das.type){
-            lastlastparent = lastparent;
-            nextparent = collision.transform.gameObject;
-            lastparent = collision.transform.gameObject;
+                lastlastparent = lastparent;
+                nextparent = collision.transform.gameObject;
+                lastparent = collision.transform.gameObject;
+                Debug.Log("Hier: "+lastlastparent+" und "+nextparent+" sowie"+ lastparent);
+            }
+            else
+            {
+                Debug.Log("hitbutnotright "+collision.gameObject.GetComponent<effectpossscript>().type+" and "+das.type);
             }
         }
     }
     public void OnTriggerExit2D (Collider2D collision)
     {
         
-        if (collision.transform.CompareTag("position"))
+        if (collision.transform.CompareTag("position") && collision.gameObject.GetComponent<effectpossscript>().type == das.type)
         {
             nextparent = null;
             lastparent = lastlastparent;

@@ -11,7 +11,8 @@ public class MainMagicUIScript : MonoBehaviour
     public GameObject rangedtier3;
     public GameObject buildSpace;
     public SpellBuildScript builder;
-    
+    public GameObject inventorylist;
+    public GameObject SpellUI;
     public class Spell
     {
         public List<string> effects;
@@ -28,6 +29,7 @@ public class MainMagicUIScript : MonoBehaviour
             this.manacost = manacost;
         }
     }
+    public List<Spell> spellsowned = new List<Spell>();
     public playermovement uiman;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -49,4 +51,14 @@ public class MainMagicUIScript : MonoBehaviour
         tier.SetActive(true);
         this.gameObject.SetActive(false);
     }
+    /*public void Aufreihen(List<Spell> das,GameObject content,GameObject ui, string was)
+    {
+        for (int i = 0; i < das.Count; i++)
+        {
+            GameObject obj = Instantiate(ui, Vector3.zero, Quaternion.identity);
+            obj.transform.SetParent(content.transform);
+            uiinvscript script = obj.GetComponent<uiinvscript>();
+            script.das = das[i];
+        }
+    }*/
 }

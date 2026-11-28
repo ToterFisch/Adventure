@@ -19,6 +19,7 @@ public class SpellBuildScript : MonoBehaviour
     public GameObject inspected;
     public GameObject effectdisplay;
     public GameObject numberdisplay;
+    [System.Serializable] //this was why i couldnt see it in the editor
     public class Effect
     {
         public string name;
@@ -37,18 +38,24 @@ public class SpellBuildScript : MonoBehaviour
             this.type = type;
         }
     }
-    public List<Effect> effectsowned = new List<Effect>();
-    public List<Effect> factorsowned = new List<Effect>();
-    public List<Effect> multiplierowned = new List<Effect>();
+
+    public List<Effect> effectsowned;
+    public List<Effect> factorsowned;
+    public List<Effect> multiplierowned;
+    public List<Effect> stuffowned;
+    public Effect[] juststuff;
+    public MainMagicUIScript maini;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         
+        Aufreihen(stuffowned,effectinvcontent,spellui,"penis");
     }
     
     // Update is called once per frame
     void Update()
     {
+        
         if (inspected != null)
         {
             uiinvscript scrub = inspected.GetComponent<uiinvscript>();
@@ -87,8 +94,23 @@ public class SpellBuildScript : MonoBehaviour
     {
         tierscript tier = currentier.GetComponent<tierscript>();
         MainMagicUIScript.Spell  newone = new MainMagicUIScript.Spell(new List<string>(),new List<int>(),"",0f,0);
+        newone.name = tier.name;
         newone.effects.Add(tier.maineffectr.das.name);
-        //newone.strength.Add(tier.);
+        newone.strength.Add(tier.mainstrength);
+        newone.effects.Add(tier.sideeffect1);
+        newone.strength.Add(tier.sidestrength1);
+        newone.effects.Add(tier.sideeffect2);
+        newone.strength.Add(tier.sidestrength2);
+        newone.effects.Add(tier.sideeffect3);
+        newone.strength.Add(tier.sidestrength3);
+        newone.effects.Add(tier.sideeffect4);
+        newone.strength.Add(tier.sidestrength4);
+        newone.effects.Add(tier.sideeffect5);
+        newone.strength.Add(tier.sidestrength5);
+        newone.effects.Add(tier.sideeffect6);
+        newone.strength.Add(tier.sidestrength6);
+        newone.cooldown = tier.cooldown;
+        maini.spellsowned.Add(newone);
     }
     public void Anzeigen(Effect das)
     {
@@ -108,7 +130,6 @@ public class SpellBuildScript : MonoBehaviour
             obj.transform.SetParent(content.transform);
             uiinvscript script = obj.GetComponent<uiinvscript>();
             script.das = das[i];
-            
         }
     }
     public void Schließen(GameObject content)

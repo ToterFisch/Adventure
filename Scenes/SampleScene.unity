@@ -245,6 +245,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: sideffect6
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: effect
   belegt: 0
@@ -488,6 +495,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: number1
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: factor
   belegt: 0
@@ -1260,6 +1274,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: sideffect5
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: effect
   belegt: 0
@@ -1655,6 +1676,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: maineffect
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: effect
   belegt: 0
@@ -2201,6 +2229,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: sideffect2
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: effect
   belegt: 0
@@ -2688,6 +2723,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: sideeffect1
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: effect
   belegt: 0
@@ -17140,8 +17182,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 456829553}
+  m_Children: []
   m_Father: {fileID: 145552913}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -17169,7 +17210,7 @@ MonoBehaviour:
   m_ChildAlignment: 0
   m_StartCorner: 0
   m_StartAxis: 0
-  m_CellSize: {x: 70, y: 70}
+  m_CellSize: {x: 40, y: 40}
   m_Spacing: {x: 30, y: 30}
   m_Constraint: 0
   m_ConstraintCount: 2
@@ -18048,6 +18089,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: multiplier1
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: multiplier
   belegt: 0
@@ -18268,181 +18316,54 @@ MonoBehaviour:
   - {fileID: 1124977580}
   - {fileID: 1579748686}
   currentier: {fileID: 0}
-  spellui: {fileID: 0}
+  spellui: {fileID: 1763273501634500079, guid: 221ee3b656b5d79a5a0919430cbefc4f, type: 3}
   effectinvcontent: {fileID: 401504463}
   inspected: {fileID: 0}
   effectdisplay: {fileID: 1161596271}
   numberdisplay: {fileID: 36212715}
---- !u!1 &456829552
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 456829553}
-  - component: {fileID: 456829555}
-  - component: {fileID: 456829554}
-  - component: {fileID: 456829556}
-  - component: {fileID: 456829558}
-  - component: {fileID: 456829557}
-  m_Layer: 5
-  m_Name: EffectUI
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &456829553
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456829552}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 401504464}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &456829554
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456829552}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: -2272042727130509172, guid: aef0b4a30da78c251b9f289cbd77a576, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &456829555
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456829552}
-  m_CullTransparentMesh: 1
---- !u!114 &456829556
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456829552}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cafc73867c4468e458b29347416c0cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  builder: {fileID: 0}
-  mainmage: {fileID: 0}
-  mouseon: 0
-  clicked: 0
-  lastlastparent: {fileID: 0}
-  lastparent: {fileID: 401504463}
-  nextparent: {fileID: 0}
---- !u!61 &456829557
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456829552}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 70, y: 70}
-  m_EdgeRadius: 0
---- !u!50 &456829558
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456829552}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 0
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
+  effectsowned: []
+  factorsowned: []
+  multiplierowned: []
+  stuffowned:
+  - name: Incinerate
+    image: {fileID: 309373707, guid: 26b46c1162fb5b48b867ccfead142142, type: 3}
+    strength: 0
+    description: Incinerates the first enemy it hits
+    cooldown: 0.05
+    type: effect
+  - name: Fireblast
+    image: {fileID: 896843604, guid: 26b46c1162fb5b48b867ccfead142142, type: 3}
+    strength: 0
+    description: Deals damage and applies fire to first hit enemy
+    cooldown: 0.05
+    type: effect
+  - name: Storm of sparks
+    image: {fileID: -1716245352, guid: 26b46c1162fb5b48b867ccfead142142, type: 3}
+    strength: 0
+    description: Creates a little shower of sparks around first hit enemy that applyes
+      fire to all enemies in it
+    cooldown: 0.05
+    type: effect
+  - name: Five
+    image: {fileID: -1851077375, guid: 26b46c1162fb5b48b867ccfead142142, type: 3}
+    strength: 5
+    description: Has the value five.
+    cooldown: 0.05
+    type: factor
+  - name: x Two
+    image: {fileID: -1851077375, guid: 26b46c1162fb5b48b867ccfead142142, type: 3}
+    strength: 2
+    description: Multiplies the value of target effect by five.
+    cooldown: 0.05
+    type: multiplier
+  - name: Three
+    image: {fileID: -1851077375, guid: 26b46c1162fb5b48b867ccfead142142, type: 3}
+    strength: 3
+    description: Has the value three.
+    cooldown: 0.05
+    type: factor
+  juststuff: []
+  maini: {fileID: 0}
 --- !u!1 &497818860
 GameObject:
   m_ObjectHideFlags: 0
@@ -47048,6 +46969,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: sideffect4
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: effect
   belegt: 0
@@ -48027,8 +47955,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1478596666}
   m_HandleRect: {fileID: 1478596665}
   m_Direction: 2
-  m_Value: 0.49998316
-  m_Size: 0.66022414
+  m_Value: -0.0000004342433
+  m_Size: 0.6596916
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -48777,7 +48705,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -92.979, y: 140.56}
+  m_AnchoredPosition: {x: -92.979, y: 281.11053}
   m_SizeDelta: {x: 185.9586, y: 827.3407}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &747765686
@@ -50899,6 +50827,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: number3
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: factor
   belegt: 0
@@ -52593,6 +52528,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: number2
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: factor
   belegt: 0
@@ -56011,7 +55953,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 247, y: 0.000016212}
+  m_AnchoredPosition: {x: 238.18, y: -0.001551}
   m_SizeDelta: {x: 693.283, y: 563.2303}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1448378836
@@ -56256,6 +56198,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: number4
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: factor
   belegt: 0
@@ -149453,6 +149402,8 @@ MonoBehaviour:
   rangedtier3: {fileID: 0}
   buildSpace: {fileID: 445401157}
   builder: {fileID: 0}
+  inventorylist: {fileID: 0}
+  SpellUI: {fileID: 0}
   uiman: {fileID: 0}
 --- !u!1 &2038385585
 GameObject:
@@ -149536,8 +149487,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1490138909}
   m_HandleRect: {fileID: 1490138908}
   m_Direction: 0
-  m_Value: 0.49999836
-  m_Size: 0.7843312
+  m_Value: 0.4999985
+  m_Size: 0.78433114
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -150024,6 +149975,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   name: sideffect3
+  das:
+    name: 
+    image: {fileID: 0}
+    strength: 0
+    description: 
+    cooldown: 0
+    type: 
   zugewiesen: {fileID: 0}
   type: effect
   belegt: 0
