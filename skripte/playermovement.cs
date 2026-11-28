@@ -84,7 +84,7 @@ public class playermovement : MonoBehaviour
             }
             if (uiopen == magic.gameObject || uiopen == magic.buildSpace)
             {
-                magic.C();
+                magic.Escape();
             }
         }
         if (Input.GetKeyDown(KeyCode.Space))

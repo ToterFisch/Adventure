@@ -49,7 +49,7 @@ public class SpellBuildScript : MonoBehaviour
     void Start()
     {
         
-        Aufreihen(stuffowned,effectinvcontent,spellui,"penis");
+        
     }
     
     // Update is called once per frame

@@ -37,7 +37,7 @@ public class MainMagicUIScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        uiman = GameObject.Find("Player").GetComponent<playermovement>(); 
+        //uiman = GameObject.Find("Player").GetComponent<playermovement>(); doesnt work because hasnt started yet
         
     }
 
@@ -48,44 +48,46 @@ public class MainMagicUIScript : MonoBehaviour
     }
     public void C()
     {
+        Debug.Log("inthis");
+        Debug.Log(uiman.uiopen + "and" + buildSpace.activeInHierarchy);
         if(uiman.uiopen == null && buildSpace.activeInHierarchy != true){
+            Debug.Log("1");
             this.gameObject.SetActive(true);
-            anzeigendingens.SetActive(true);
-            invan = true;
-            invon(shoes,itemanzeigecontent,itemanzeige,null, lastone);
-            uiman.uiopen = invents;
+            uiman.uiopen = this.gameObject;
         }
         else if (uiman.uiopen == buildSpace)
         {
+            Debug.Log("2");
             foreach(Transform child in effectcontent.transform)
             {
                 Destroy(child.gameObject);
             }
-            //gonna need this later on
             currenttier.SetActive(false);
             buildSpace.SetActive(false);
             uiman.uiopen = null;
         }
         else
         {
+            Debug.Log("3");
             Escape();
         }
     }
     public void Escape()
     {
         
-        if(this.gameObject.activeInHierarchy == true){
+        if(buildSpace.activeInHierarchy == true){
+            Debug.Log("inescape");
             foreach(Transform child in effectcontent.transform)
             {
                 Destroy(child.gameObject);
             }
-            //gonna need this later on
             currenttier.SetActive(false);
             buildSpace.SetActive(false);
-            uiman.uiopen = null;
+            this.gameObject.SetActive(true);
+            uiman.uiopen = this.gameObject;
         }
             
-        else if(invents.activeInHierarchy == true)
+        else if(this.gameObject.activeInHierarchy == true)
         {
             foreach(Transform child in spellcontent.transform)
             {
@@ -100,6 +102,7 @@ public class MainMagicUIScript : MonoBehaviour
         buildSpace.SetActive(true);
         builder.currentier = tier;
         currenttier = tier;
+        builder.Aufreihen(builder.stuffowned,builder.effectinvcontent,builder.spellui,"penis");
         uiman.uiopen = buildSpace;
         tier.SetActive(true);
         this.gameObject.SetActive(false);
