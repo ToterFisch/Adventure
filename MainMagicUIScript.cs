@@ -8,11 +8,13 @@ using System.Collections.Generic;
 using System.Linq;
 public class MainMagicUIScript : MonoBehaviour
 {
-    public GameObject rangedtier3;
+    public GameObject currenttier;
     public GameObject buildSpace;
     public SpellBuildScript builder;
     public GameObject inventorylist;
     public GameObject SpellUI;
+    public GameObject effectcontent;
+    public GameObject spellcontent;
     [System.Serializable]
     public class Spell
     {
@@ -44,10 +46,60 @@ public class MainMagicUIScript : MonoBehaviour
     {
         
     }
+    public void C()
+    {
+        if(uiman.uiopen == null && buildSpace.activeInHierarchy != true){
+            this.gameObject.SetActive(true);
+            anzeigendingens.SetActive(true);
+            invan = true;
+            invon(shoes,itemanzeigecontent,itemanzeige,null, lastone);
+            uiman.uiopen = invents;
+        }
+        else if (uiman.uiopen == buildSpace)
+        {
+            foreach(Transform child in effectcontent.transform)
+            {
+                Destroy(child.gameObject);
+            }
+            //gonna need this later on
+            currenttier.SetActive(false);
+            buildSpace.SetActive(false);
+            uiman.uiopen = null;
+        }
+        else
+        {
+            Escape();
+        }
+    }
+    public void Escape()
+    {
+        
+        if(this.gameObject.activeInHierarchy == true){
+            foreach(Transform child in effectcontent.transform)
+            {
+                Destroy(child.gameObject);
+            }
+            //gonna need this later on
+            currenttier.SetActive(false);
+            buildSpace.SetActive(false);
+            uiman.uiopen = null;
+        }
+            
+        else if(invents.activeInHierarchy == true)
+        {
+            foreach(Transform child in spellcontent.transform)
+            {
+                Destroy(child.gameObject);
+            }
+            this.gameObject.SetActive(false);
+            uiman.uiopen = null;
+        }
+    }
     public void OpenBuildSpace(GameObject tier)
     {
         buildSpace.SetActive(true);
         builder.currentier = tier;
+        currenttier = tier;
         uiman.uiopen = buildSpace;
         tier.SetActive(true);
         this.gameObject.SetActive(false);

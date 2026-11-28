@@ -50442,7 +50442,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 355.4405, y: -8}
+  m_AnchoredPosition: {x: 288, y: -8}
   m_SizeDelta: {x: 492.401, y: 569.6601}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &800589149
@@ -50639,7 +50639,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -429, y: 56}
+  m_AnchoredPosition: {x: -349, y: -8}
   m_SizeDelta: {x: 354.4155, y: 36.2213}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &833831471
@@ -52036,7 +52036,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Create A new ranged Spell
+  m_text: Create Tier3 Ranged Spell
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -152359,6 +152359,7 @@ MonoBehaviour:
   builder: {fileID: 445401161}
   inventorylist: {fileID: 0}
   SpellUI: {fileID: 0}
+  spellsowned: []
   uiman: {fileID: 0}
 --- !u!1 &2038385585
 GameObject:

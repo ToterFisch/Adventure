@@ -16,6 +16,7 @@ public class playermovement : MonoBehaviour
     public inventory inventory;
     public GameObject uiopen;
     public uimanagerskript npctalk;
+    public MainMagicUIScript magic;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -68,11 +69,22 @@ public class playermovement : MonoBehaviour
                 inventory.R();
             }
         }
+        if (Input.GetKeyDown(KeyCode.C))
+        {
+            if(uiopen == magic.gameObject || uiopen == null || uiopen == magic.buildSpace)
+            {
+                magic.C();
+            }
+        }
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (uiopen == inventory.invents|| uiopen == inventory.iteminv)
             {
                 inventory.Escape();
+            }
+            if (uiopen == magic.gameObject || uiopen == magic.buildSpace)
+            {
+                magic.C();
             }
         }
         if (Input.GetKeyDown(KeyCode.Space))
