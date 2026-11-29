@@ -8,6 +8,7 @@ using System.Data;
 public class tierscript : MonoBehaviour
 {
     public string name;
+    public string description;
     public string maineffect;
     public int mainstrength;
     public string sideeffect1;
@@ -27,6 +28,7 @@ public class tierscript : MonoBehaviour
     public float cooldown;
     public float basiscooldown;
     public TMP_InputField namestuffr;
+    public TMP_InputField descriptionr;
     public effectpossscript maineffectr;
     public effectpossscript number1r;
     public effectpossscript sideeffect1r;
@@ -58,6 +60,7 @@ public class tierscript : MonoBehaviour
     public void MachMathe()
     {
         name = namestuffr.text;
+        description = descriptionr.text;
         cooldown = 0;
         maineffect = null;
         multiplier1 = 0;

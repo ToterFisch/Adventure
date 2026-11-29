@@ -23,13 +23,15 @@ public class MainMagicUIScript : MonoBehaviour
         public string name;
         public float cooldown;
         public int manacost;//not shure if im gonna need this
-        public Spell(List<string> effects,List<int> strength,string name,float cooldown,int manacost)
+        public string description;
+        public Spell(List<string> effects,List<int> strength,string name,float cooldown,int manacost,string description)
         {
             this.effects = effects;
             this.strength = strength;
             this.name = name;
             this.cooldown = cooldown;
             this.manacost = manacost;
+            this.description = description;
         }
     }
     public List<Spell> spellsowned = new List<Spell>();
@@ -54,6 +56,8 @@ public class MainMagicUIScript : MonoBehaviour
             Debug.Log("1");
             this.gameObject.SetActive(true);
             uiman.uiopen = this.gameObject;
+            Aufreihen(spellsowned,spellcontent,SpellUI,"doesntmatter");
+
         }
         else if (uiman.uiopen == buildSpace)
         {
@@ -85,6 +89,7 @@ public class MainMagicUIScript : MonoBehaviour
             buildSpace.SetActive(false);
             this.gameObject.SetActive(true);
             uiman.uiopen = this.gameObject;
+            Aufreihen(spellsowned,spellcontent,SpellUI,"doesntmatter");
         }
             
         else if(this.gameObject.activeInHierarchy == true)
@@ -107,14 +112,22 @@ public class MainMagicUIScript : MonoBehaviour
         tier.SetActive(true);
         this.gameObject.SetActive(false);
     }
-    /*public void Aufreihen(List<Spell> das,GameObject content,GameObject ui, string was)
+    public void Aufreihen(List<Spell> das,GameObject content,GameObject ui, string was)
     {
         for (int i = 0; i < das.Count; i++)
         {
             GameObject obj = Instantiate(ui, Vector3.zero, Quaternion.identity);
             obj.transform.SetParent(content.transform);
-            uiinvscript script = obj.GetComponent<uiinvscript>();
+            spelluiinvscript script = obj.GetComponent<spelluiinvscript>();
             script.das = das[i];
         }
-    }*/
+    }
+    public void Abreihen(GameObject content)
+    {
+        foreach(Transform child in content.transform)
+        {
+            Debug.Log(child.name);
+            Destroy(child.gameObject);
+        }
+    }
 }
