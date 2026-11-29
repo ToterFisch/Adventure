@@ -9,7 +9,10 @@ They then tell them to get out there and show this god the world, get stronger a
 Ask the NPC to teach you some basics to start the tutorial. And of course you can see the dummie moving ok i did not not implement it, nüch. 
 (Yeah i know the slime cant die i will fix it soon so just ignore him and talk to beardo anyways he will act like he is dead and you cant die at all). 
 After that you can look into the living house to watch Victor do food stuff. according to a daily schedule. He will always talk to you when he walks so just accept it and wait until he is done. 
-Also you can plant stuff now ask Fungal for more information.
+Also you can plant stuff now ask Fungal for more information. 
+You can press C now to open the spel inventory. If you press the only button you open the spell build ui. Here you can drag and drop effects and numbers to 
+corresponding positions to build new spells. You can name and describe them and then "export" by pressing save. If you ow go back to the other menu you will
+see your spell there. (dont try to mess with it its really buggy, also dont move your cursor to fast or you brake the drag and drop)
 
 In the moment there sometimes is a dialogue bug where the tutorial npc always gives you the same answer no matter which choices you make. 
 I could "fix" that by tabbing in and out of the browser waiting and hovering over the choice before clicking.
