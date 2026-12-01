@@ -14,6 +14,7 @@ public class MainMagicUIScript : MonoBehaviour
     public GameObject inventorylist;
     public GameObject SpellUI;
     public GameObject effectcontent;
+    public GameObject lastone;
     public GameObject spellcontent;
     [System.Serializable]
     public class Spell
@@ -62,6 +63,7 @@ public class MainMagicUIScript : MonoBehaviour
         else if (uiman.uiopen == buildSpace)
         {
             Debug.Log("2");
+            currenttier.SendMessage("SendHome");
             foreach(Transform child in effectcontent.transform)
             {
                 Destroy(child.gameObject);
@@ -81,6 +83,7 @@ public class MainMagicUIScript : MonoBehaviour
         
         if(buildSpace.activeInHierarchy == true){
             Debug.Log("inescape");
+            currenttier.SendMessage("SendHome");
             foreach(Transform child in effectcontent.transform)
             {
                 Destroy(child.gameObject);
@@ -104,6 +107,10 @@ public class MainMagicUIScript : MonoBehaviour
     }
     public void OpenBuildSpace(GameObject tier)
     {
+        foreach(Transform child in spellcontent.transform)
+        {
+            Destroy(child.gameObject);
+        }
         buildSpace.SetActive(true);
         builder.currentier = tier;
         currenttier = tier;
@@ -121,6 +128,23 @@ public class MainMagicUIScript : MonoBehaviour
             spelluiinvscript script = obj.GetComponent<spelluiinvscript>();
             script.das = das[i];
         }
+    }
+    public void StartWriting(GameObject obj)
+    {
+        if (obj != uiman.uiopen)
+        {
+            lastone = uiman.uiopen;
+            uiman.uiopen = obj;
+        }
+        
+    }
+    public void StopWriting(GameObject obj)
+    {
+        if (obj == uiman.uiopen)
+        {
+            uiman.uiopen = lastone;
+        }
+        
     }
     public void Abreihen(GameObject content)
     {

@@ -16,6 +16,7 @@ public class uiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerExitHan
     public GameObject lastparent;
     public GameObject nextparent;
     public Image bild;
+    public bool mousedown;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -37,10 +38,11 @@ public class uiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerExitHan
         
         if (mouseon == true)
         {
-            if (Input.GetMouseButton(0))
+            if (Input.GetMouseButtonDown(0))
             {
                 transform.SetParent(GameObject.Find("SpellBuildUi").transform);
                 transform.position = Input.mousePosition;
+                mousedown = true;
             }
             if (Input.GetMouseButtonUp(0)) 
             {
@@ -50,12 +52,18 @@ public class uiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerExitHan
                     effectpossscript scripti = lastparent.GetComponent<effectpossscript>();
                     scripti.das = das;
                     scripti.belegt = true;
+                    scripti.zugewiesen = this.gameObject;
                 }
+                mousedown = false;
             }
         }
-        
+        if (mousedown == true)
+        {
+            transform.SetParent(GameObject.Find("SpellBuildUi").transform);
+            transform.position = Input.mousePosition;
+            mousedown = true;
+        }
     }
-    //there is a bug that if you hover over an effectposition and a number position at the same time it breacks the drag and drop needs fix! anyway i dont want to
     public void OnPointerEnter(PointerEventData eventData)
     {
         mouseon = true;
@@ -95,5 +103,16 @@ public class uiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerExitHan
             lastlastparent = null;
             collision.gameObject.GetComponent<effectpossscript>().belegt = false;
         }
+    }
+    public void GoHome()
+    {
+        Debug.Log("messagerecieved"+lastparent);
+        effectpossscript scripti = lastparent.GetComponent<effectpossscript>();
+        scripti.das = null;
+        scripti.belegt = false;
+        scripti.zugewiesen = null;
+        lastparent = builder.effectinvcontent;
+        this.transform.SetParent(lastparent.transform);
+        Debug.Log("gonehome "+lastparent+" now "+this.transform.parent);
     }
 }

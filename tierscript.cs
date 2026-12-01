@@ -45,6 +45,7 @@ public class tierscript : MonoBehaviour
     public effectpossscript multiplier1r;
     public effectpossscript multiplier2r;
     public int tiertier;
+    public bool debug;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -55,7 +56,11 @@ public class tierscript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (debug == true)
+        {
+            SendHome();
+            debug = false;
+        }
     }
     public void MachMathe()
     {
@@ -143,5 +148,25 @@ public class tierscript : MonoBehaviour
             sidestrength6 = number4r.das.strength;
 
         }
+    }
+    public void SendHome()
+    {
+        
+        maineffectr.zugewiesen.SendMessage("GoHome");
+        Debug.Log("firstMessagesend");
+        multiplier1r.zugewiesen.SendMessage("GoHome");
+        number1r.zugewiesen.SendMessage("GoHome");
+        sideeffect1r.zugewiesen.SendMessage("GoHome");
+        number2r.zugewiesen.SendMessage("GoHome");
+        sideeffect2r.zugewiesen.SendMessage("GoHome");
+        number3r.zugewiesen.SendMessage("GoHome");
+        sideeffect3r.zugewiesen.SendMessage("GoHome");
+        number4r.zugewiesen.SendMessage("GoHome");
+        sideeffect4r.zugewiesen.SendMessage("GoHome");
+        number5r.zugewiesen.SendMessage("GoHome");
+        sideeffect5r.zugewiesen.SendMessage("GoHome");
+        number6r.zugewiesen.SendMessage("GoHome");
+        sideeffect6r.zugewiesen.SendMessage("GoHome");
+        multiplier2r.zugewiesen.SendMessage("GoHome");
     }
 }

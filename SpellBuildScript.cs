@@ -96,6 +96,7 @@ public class SpellBuildScript : MonoBehaviour
         tier.MachMathe();
         MainMagicUIScript.Spell  newone = new MainMagicUIScript.Spell(new List<string>(),new List<int>(),"",0f,0,"");
         newone.name = tier.name;
+        newone.description = tier.description;
         newone.effects.Add(tier.maineffectr.das.name);
         newone.strength.Add(tier.mainstrength);
         newone.effects.Add(tier.sideeffect1);
