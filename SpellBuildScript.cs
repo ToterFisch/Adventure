@@ -94,7 +94,7 @@ public class SpellBuildScript : MonoBehaviour
     {
         tierscript tier = currentier.GetComponent<tierscript>();
         tier.MachMathe();
-        MainMagicUIScript.Spell  newone = new MainMagicUIScript.Spell(new List<string>(),new List<int>(),"",0f,0,"");
+        MainMagicUIScript.Spell  newone = new MainMagicUIScript.Spell(new List<string>(),new List<int>(),"",0f,0,"",null);
         newone.name = tier.name;
         newone.description = tier.description;
         newone.effects.Add(tier.maineffectr.das.name);
@@ -112,6 +112,7 @@ public class SpellBuildScript : MonoBehaviour
         newone.effects.Add(tier.sideeffect6);
         newone.strength.Add(tier.sidestrength6);
         newone.cooldown = tier.cooldown;
+        newone.bild = tier.maineffectr.das.image;
         maini.spellsowned.Add(newone);
     }
     public void Anzeigen(Effect das)

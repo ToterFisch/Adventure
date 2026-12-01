@@ -17,6 +17,8 @@ public class playermovement : MonoBehaviour
     public GameObject uiopen;
     public uimanagerskript npctalk;
     public MainMagicUIScript magic;
+    public MainMagicUIScript.Spell currentspell;
+    public MainMagicUIScript magicman;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -85,6 +87,61 @@ public class playermovement : MonoBehaviour
             if (uiopen == magic.gameObject || uiopen == magic.buildSpace)
             {
                 magic.Escape();
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha1))
+        {
+            if (currentspell != null)
+            {
+                magicman.spellsequipped[0] = currentspell;
+            }
+            else
+            {
+                magicman.spellpos = magicman.spellsequipped[0];
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha2))
+        {
+            if (currentspell != null)
+            {
+                magicman.spellsequipped[1] = currentspell;
+            }
+            else
+            {
+                magicman.spellpos = magicman.spellsequipped[1];
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha3))
+        {
+            if (currentspell != null)
+            {
+                magicman.spellsequipped[2] = currentspell;
+            }
+            else
+            {
+                magicman.spellpos = magicman.spellsequipped[2];
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha4))
+        {
+            if (currentspell != null)
+            {
+                magicman.spellsequipped[3] = currentspell;
+            }
+            else
+            {
+                magicman.spellpos = magicman.spellsequipped[3];
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha5))
+        {
+            if (currentspell != null)
+            {
+                magicman.spellsequipped[4] = currentspell;
+            }
+            else
+            {
+                magicman.spellpos = magicman.spellsequipped[4];
             }
         }
         if (Input.GetKeyDown(KeyCode.Space))

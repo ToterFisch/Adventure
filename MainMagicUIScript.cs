@@ -25,7 +25,8 @@ public class MainMagicUIScript : MonoBehaviour
         public float cooldown;
         public int manacost;//not shure if im gonna need this
         public string description;
-        public Spell(List<string> effects,List<int> strength,string name,float cooldown,int manacost,string description)
+        public Sprite bild;
+        public Spell(List<string> effects,List<int> strength,string name,float cooldown,int manacost,string description,Sprite bild)
         {
             this.effects = effects;
             this.strength = strength;
@@ -33,21 +34,28 @@ public class MainMagicUIScript : MonoBehaviour
             this.cooldown = cooldown;
             this.manacost = manacost;
             this.description = description;
+            this.bild = bild;
         }
     }
     public List<Spell> spellsowned = new List<Spell>();
+    public Spell[] spellsequipped = new Spell[5];
+    public Spell spellpos;
+    public Image spellposimage;
     public playermovement uiman;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         //uiman = GameObject.Find("Player").GetComponent<playermovement>(); doesnt work because hasnt started yet
-        
+        spellpos = null;
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        if (spellpos != null)
+        {
+            spellposimage.sprite = spellpos.bild;
+        }
     }
     public void C()
     {
@@ -64,6 +72,7 @@ public class MainMagicUIScript : MonoBehaviour
         {
             Debug.Log("2");
             currenttier.SendMessage("SendHome");
+            uiman.currentspell = null;
             foreach(Transform child in effectcontent.transform)
             {
                 Destroy(child.gameObject);
@@ -82,6 +91,7 @@ public class MainMagicUIScript : MonoBehaviour
     {
         
         if(buildSpace.activeInHierarchy == true){
+            uiman.currentspell = null;
             Debug.Log("inescape");
             currenttier.SendMessage("SendHome");
             foreach(Transform child in effectcontent.transform)
