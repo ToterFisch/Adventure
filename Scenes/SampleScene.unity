@@ -21283,7 +21283,7 @@ MonoBehaviour:
     description: Deals damage and applies fire to first hit enemy
     cooldown: 0.05
     type: effect
-  - name: Storm of sparks
+  - name: Sparkstorm
     image: {fileID: -1716245352, guid: 26b46c1162fb5b48b867ccfead142142, type: 3}
     strength: 0
     description: Creates a little shower of sparks around first hit enemy that applyes
@@ -56582,6 +56582,8 @@ GameObject:
   - component: {fileID: 897577266}
   - component: {fileID: 897577268}
   - component: {fileID: 897577267}
+  - component: {fileID: 897577269}
+  - component: {fileID: 897577270}
   m_Layer: 0
   m_Name: Ranged Spell
   m_TagString: Untagged
@@ -56705,6 +56707,48 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &897577269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 897577265}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5c839ab4a3bbbaafa5fdc1b96d31151, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  das:
+    effects: []
+    strength: 
+    name: 
+    cooldown: 0
+    manacost: 0
+    description: 
+    bild: {fileID: 0}
+--- !u!95 &897577270
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 897577265}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: e9fc85da5aacba4998da076ae9dbc8a5, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &903614516
 GameObject:
   m_ObjectHideFlags: 0
