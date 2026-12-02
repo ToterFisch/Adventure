@@ -13,6 +13,7 @@ public class MainMagicUIScript : MonoBehaviour
     public SpellBuildScript builder;
     public GameObject inventorylist;
     public GameObject SpellUI;
+    public GameObject RangedSpell;
     public GameObject effectcontent;
     public GameObject lastone;
     public GameObject spellcontent;
@@ -57,6 +58,7 @@ public class MainMagicUIScript : MonoBehaviour
             spellposimage.sprite = spellpos.bild;
         }
     }
+    
     public void C()
     {
         Debug.Log("inthis");

@@ -9,11 +9,14 @@ using System;
 using System.Linq;
 public class slimescript : MonoBehaviour
 {
+    public MagicalHitScript maghit;
     public string schadensart;
     public int damage;
+    public int damagetaken;
     public int leben;
     public string resistenz;
     public int verteidigung;
+    public int armorlost;
     public Animator anna;
     public bool aggro;
     public float itch;
@@ -36,12 +39,16 @@ public class slimescript : MonoBehaviour
         player = GameObject.Find("Player").transform;
         rich = this.gameObject.GetComponent<Rigidbody2D>();
         penis = false;
+        maghit.leben = leben;
+        maghit.speed = speed;
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (leben <= 0)
+        maghit.leben = leben;
+        maghit.speed = speed;
+        if (leben-damagetaken <= 0)
         {
             Destroy(this.gameObject);
         }
@@ -113,13 +120,13 @@ public class slimescript : MonoBehaviour
             jump = false;
             for (int i = werte.damage; i > 0; i--)
             {
-                if (verteidigung > 0)
+                if (verteidigung-armorlost > 0)
                 {
-                    verteidigung --;
+                    armorlost++;
                 }
                 else
                 {
-                    leben --;
+                    damagetaken++;
                 }
             }
             penis = true;

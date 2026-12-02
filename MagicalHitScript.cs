@@ -9,6 +9,8 @@ using System;
 using System.Linq;
 public class MagicalHitScript : MonoBehaviour
 {
+    public int leben;
+    
     /*public int fire;
     public float firestop;
     public int ice;
@@ -16,20 +18,64 @@ public class MagicalHitScript : MonoBehaviour
     public int poison;
     public float poisonstop;*/
     public float timer;
+    public int timecounter;
     public Dictionary<string, int> dick = new Dictionary<string, int>{{"fire",0},{"poison",0},{"ice",0}};
     public Dictionary<string, int> dicktimes = new Dictionary<string, int>{{"fire",0},{"poison",0},{"ice",0}};
     public Dictionary<int, string> getnames = new Dictionary<int, string>{{0,"fire"},{1,"poison"},{2,"ice"}};
+    public float speedbefore;
+    public float speed;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        speedbefore = 0;
     }
 
     // Update is called once per frame
     void Update()
     {
-        timer = timer + Time.deltaTime;
-      
+        if (dick["ice"] == 0 && speedbefore != 0)
+        {
+            speed = speedbefore;
+            speedbefore = 0;
+        }
+        if (timer < 1)
+        {
+            timer = timer + Time.deltaTime;
+        }
+        else
+        {
+            timer = 0;
+            timecounter++;
+        }
+        for (int i = 0; i< dick.Count; i++)
+        {
+            if (dick[getnames[i]] > 0 && dicktimes[getnames[i]] == timecounter%(dicktimes[getnames[i]]+1))
+            {
+                this.gameObject.SendMessage(getnames[i]);
+            }
+        }
+    }
+    public void fire()
+    {
+        this.gameObject.SendMessage("Hit",new swordattakskript.values(dick["fire"],"burn"));
+        dick["fire"] = dick["fire"]/2;
+    }
+    public void poison()
+    {
+        this.gameObject.SendMessage("Hit",new swordattakskript.values(leben/5,"poison"));
+        dick["poison"] --;
+    }
+    public void ice()
+    {
+        this.gameObject.SendMessage("Hit",new swordattakskript.values(leben/10,"frost"));
+        
+        if (speedbefore != 0)
+        {
+            speedbefore = speed;
+            speed = speed/2;
+        }
+        
+        dick["ice"] --;
     }
     public void MagicHit(RangedSpellScript.MagicHit hit)
     {

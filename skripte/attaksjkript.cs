@@ -7,6 +7,7 @@ using System.Collections.Generic;
 
 public class attackscript : MonoBehaviour
 {
+    public MainMagicUIScript magic;
     public GameObject swordattack;
     public GameObject hammerattack;
     public GameObject lanceattack;
@@ -161,5 +162,22 @@ public class attackscript : MonoBehaviour
         
         yield return new WaitForSeconds(invman.donned[wepint].geschw);
         cando2=true;
+    }
+    public void Q()
+    {
+        Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        mousePosition.z = player.position.z;
+        Vector3 direction = mousePosition - player.position;
+        direction.z = 0f;
+
+        if (direction.sqrMagnitude < 0.001f)
+            return;
+
+        direction.Normalize();
+
+        transform.position = player.position + direction * distanceFromPlayer;
+        GameObject spello = Instantiate(magic.RangedSpell,transform.position,transform.rotation);
+        
+        spello.GetComponent<RangedSpellScript>().das = magic.spellpos;
     }
 }

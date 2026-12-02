@@ -19,6 +19,7 @@ public class playermovement : MonoBehaviour
     public MainMagicUIScript magic;
     public MainMagicUIScript.Spell currentspell;
     public MainMagicUIScript magicman;
+    public attackscript attack;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -156,6 +157,13 @@ public class playermovement : MonoBehaviour
             if (uiopen == npctalk.talkbox)
             {
                 npctalk.Antispace();
+            }
+        }
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            if (uiopen == null && magicman.spellpos != null)
+            {
+                attack.Q();
             }
         }
     }

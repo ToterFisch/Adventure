@@ -245,11 +245,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e3896565ec25beb8b1efef7b66d4413, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  maghit: {fileID: 3526299836888452631}
   schadensart: slime
   damage: 2
+  damagetaken: 0
   leben: 10
   resistenz: smash
   verteidigung: 0
+  armorlost: 0
   anna: {fileID: 0}
   aggro: 0
   itch: 0
@@ -303,3 +306,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 363b21fecfbe9485c9f30cb2cd646f64, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  leben: 0
+  timer: 0
+  timecounter: 0
+  speedbefore: 0
+  speed: 0

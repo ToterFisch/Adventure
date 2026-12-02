@@ -22087,7 +22087,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -52.1, y: 40.9, z: -5}
+  m_LocalPosition: {x: -53.31, y: 35.44, z: -5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -50829,6 +50829,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00ed9e5bd440a7045be2e36e271ba238, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  magic: {fileID: 0}
   swordattack: {fileID: 7570245399171283451, guid: 368f1e49119dd84659e6ec06cf1e4410, type: 3}
   hammerattack: {fileID: 7570245399171283451, guid: 502cb6a82c460b4b2bb128f7ec461d2b, type: 3}
   lanceattack: {fileID: 7570245399171283451, guid: 83e3a2e59da8debaf8683f0a583f345d, type: 3}
@@ -63108,7 +63109,7 @@ Transform:
   m_GameObject: {fileID: 1282994889}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -52.1, y: 40.9, z: 0}
+  m_LocalPosition: {x: -53.31, y: 35.44, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -63146,6 +63147,7 @@ MonoBehaviour:
     description: 
     bild: {fileID: 0}
   magicman: {fileID: 2032020793}
+  attack: {fileID: 590102302}
 --- !u!50 &1282994894
 Rigidbody2D:
   serializedVersion: 5
@@ -163434,6 +163436,7 @@ MonoBehaviour:
   builder: {fileID: 445401161}
   inventorylist: {fileID: 0}
   SpellUI: {fileID: 6085842294788341670, guid: 90904c7730eb31a3da38f4e7bc195b7e, type: 3}
+  RangedSpell: {fileID: 897577265}
   effectcontent: {fileID: 401504463}
   lastone: {fileID: 0}
   spellcontent: {fileID: 747765686}
@@ -165448,7 +165451,7 @@ Transform:
   m_GameObject: {fileID: 2145230961}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -52.1, y: 40.9, z: -5}
+  m_LocalPosition: {x: -53.31, y: 35.44, z: -5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
