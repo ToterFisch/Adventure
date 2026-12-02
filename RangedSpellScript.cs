@@ -10,8 +10,12 @@ public class RangedSpellScript : MonoBehaviour
 {
     public MainMagicUIScript.Spell das;
     public int uff = 0;
-    public Collider2D col;
+    public BoxCollider2D col;
+    public bool debug;
+    public bool charged;
+    public float speed;
     public List<GameObject> getroffen = new List<GameObject>();
+    public Animator anni;
     [System.Serializable]
     public class MagicHit
     {
@@ -32,19 +36,38 @@ public class RangedSpellScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        col = this.gameObject.GetComponent<Collider2D>();
+        col = this.gameObject.GetComponent<BoxCollider2D>();
+        anni = this.gameObject.GetComponent<Animator>();
     }
 
     // Update is called once per frame
     void Update()
     {
+        if(charged == true)
+        {
+            transform.Translate(Vector3.up * Time.deltaTime*speed);
+        }
         
+        if (debug == true)
+        {
+            Sparkstorm(16);
+            debug = false;
+        }
+        if (charged == false)
+        {
+            this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
+        }
     }
     public void OnTriggerEnter2D(Collider2D collision)
     {
         getroffen.Add(collision.gameObject);
-        this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
-        uff++;
+        if(charged == true)
+        {
+            this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
+            charged = false;   
+        }
+        
+        
         /*for(int i = 0; i < das.effects.Count; i++)
         {
             if (das.effects[i] != null)
@@ -55,24 +78,37 @@ public class RangedSpellScript : MonoBehaviour
     }
     public void Incinerate(int strength)
     {
+        Debug.Log(das.effects[uff]);
         foreach (GameObject obj in getroffen)
         {
-            obj.SendMessage("MagicHit",new MagicHit(0,strength*2,"fire","fire"));
+            obj.SendMessage("MagicHit",new MagicHit(0,strength,"fire","burn"));
         }
-        this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
         uff++;
     }
     public void Fireblast(int strength)
     {
+        Debug.Log(das.effects[uff]);
         foreach(GameObject obj in getroffen)
         {
-            obj.SendMessage("MagicHit",new MagicHit(strength,strength,"fire","blast"));
+            obj.SendMessage("MagicHit",new MagicHit(strength/2,strength/2,"fire","blast"));
         }
-        this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
         uff++;
     }
-    public void Sparkstorm()
+    public void Sparkstorm(int strength)
     {
-        col.size.x = 2;
+        //col.bounds.Expand(new Vector2(strength/4,strength/4));
+        Debug.Log(das.effects[uff]);
+        col.size = new Vector2(strength/15,strength/15);
+        anni.SetInteger("spell",1);
+        das.effects[uff] = "Sparkstormdamage";
+    }
+    public void Sparkstormdamage(int strength)
+    {
+        Debug.Log(das.effects[uff]);
+        foreach(GameObject obj in getroffen)
+        {
+            obj.SendMessage("MagicHit",new MagicHit(strength/5,strength/5,"fire","burn"));
+        }
+        uff++;
     }
 }

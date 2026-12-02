@@ -96,6 +96,7 @@ GameObject:
   - component: {fileID: 4834806142605318598}
   - component: {fileID: 8955362726340180756}
   - component: {fileID: 4336402324278678362}
+  - component: {fileID: 3526299836888452631}
   m_Layer: 0
   m_Name: goo
   m_TagString: enemy
@@ -290,3 +291,15 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &3526299836888452631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3993677820500205611}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 363b21fecfbe9485c9f30cb2cd646f64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
