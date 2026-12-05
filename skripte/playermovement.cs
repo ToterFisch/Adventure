@@ -92,28 +92,35 @@ public class playermovement : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
+            //Debug.Log(currentspell);
             if (currentspell != null)
             {
                 magicman.spellsequipped[0] = currentspell;
             }
             else
             {
+                //Debug.Log(currentspell+" inside");
                 magicman.spellpos = magicman.spellsequipped[0];
+                magicman.spellposimage.sprite = magicman.spellpos.bild;
             }
         }
         if (Input.GetKeyDown(KeyCode.Alpha2))
         {
+            //Debug.Log(currentspell);
             if (currentspell != null)
             {
                 magicman.spellsequipped[1] = currentspell;
             }
             else
             {
+                //Debug.Log(currentspell+" inside");
                 magicman.spellpos = magicman.spellsequipped[1];
+                magicman.spellposimage.sprite = magicman.spellpos.bild;
             }
         }
         if (Input.GetKeyDown(KeyCode.Alpha3))
         {
+            Debug.Log(currentspell);
             if (currentspell != null)
             {
                 magicman.spellsequipped[2] = currentspell;
@@ -121,10 +128,12 @@ public class playermovement : MonoBehaviour
             else
             {
                 magicman.spellpos = magicman.spellsequipped[2];
+                magicman.spellposimage.sprite = magicman.spellpos.bild;
             }
         }
         if (Input.GetKeyDown(KeyCode.Alpha4))
         {
+            Debug.Log(currentspell);
             if (currentspell != null)
             {
                 magicman.spellsequipped[3] = currentspell;
@@ -132,10 +141,12 @@ public class playermovement : MonoBehaviour
             else
             {
                 magicman.spellpos = magicman.spellsequipped[3];
+                magicman.spellposimage.sprite = magicman.spellpos.bild;
             }
         }
         if (Input.GetKeyDown(KeyCode.Alpha5))
         {
+            Debug.Log(currentspell);
             if (currentspell != null)
             {
                 magicman.spellsequipped[4] = currentspell;
@@ -143,6 +154,7 @@ public class playermovement : MonoBehaviour
             else
             {
                 magicman.spellpos = magicman.spellsequipped[4];
+                magicman.spellposimage.sprite = magicman.spellpos.bild;
             }
         }
         if (Input.GetKeyDown(KeyCode.Space))
