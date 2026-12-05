@@ -50,9 +50,9 @@ public class MagicalHitScript : MonoBehaviour
         for (int i = 0; i< dick.Count; i++)
         {
             //Debug.Log(getnames[i]+dick[getnames[i]]);
-            if (dick[getnames[i]] > 0 && dicktimes[getnames[i]] == timecounter%(dicktimes[getnames[i]]+1))
+            if (dick[getnames[i]] > 0 && dicktimes[getnames[i]] == timecounter%(dicktimes[getnames[i]]+1) && timer == 0) //the &&timer == 0 was missing 
             {
-                //Debug.Log(getnames[i]+dick[getnames[i]]);
+                Debug.Log(getnames[i]+dick[getnames[i]]);
                 this.gameObject.SendMessage(getnames[i]);
             }
         }
@@ -63,6 +63,7 @@ public class MagicalHitScript : MonoBehaviour
     {
         this.gameObject.SendMessage("Hit",new swordattakskript.values(dick["fire"],"burn"));
         dick["fire"] = dick["fire"]/2;
+        Debug.Log("fire" + dick["fire"]);
     }
     public void poison()
     {

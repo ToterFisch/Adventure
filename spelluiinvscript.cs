@@ -25,7 +25,7 @@ public class spelluiinvscript : MonoBehaviour , IPointerEnterHandler, IPointerEx
         name.text = das.name;
         description.text = das.description;
         cooldown.text = "cooldown: "+das.cooldown.ToString();
-        
+        bild.sprite = das.bild;
     }
     public void OnPointerEnter(PointerEventData eventData)
     {

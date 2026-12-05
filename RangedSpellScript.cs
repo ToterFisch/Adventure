@@ -47,7 +47,7 @@ public class RangedSpellScript : MonoBehaviour
         {
             transform.Translate(Vector3.up * Time.deltaTime*speed);
         }
-        
+        anni.SetInteger("spell",0);
         if (debug == true)
         {
             Sparkstorm(16);
@@ -94,12 +94,13 @@ public class RangedSpellScript : MonoBehaviour
             }
         }*/
     }
+    // Effects that do stuff with fire
     public void Incinerate(int strength)
     {
         Debug.Log(das.effects[uff]);
         foreach (GameObject obj in getroffen)
         {
-            obj.SendMessage("MagicHit",new MagicHit(0,strength,"fire","burn"));
+            obj.SendMessage("MagicHit",new MagicHit(0,strength/3,"fire","burn"));
         }
         uff++;
     }
@@ -108,7 +109,7 @@ public class RangedSpellScript : MonoBehaviour
         Debug.Log(das.effects[uff]);
         foreach(GameObject obj in getroffen)
         {
-            obj.SendMessage("MagicHit",new MagicHit(strength/2,strength/2,"fire","blast"));
+            obj.SendMessage("MagicHit",new MagicHit(strength/5,strength/5,"fire","blast"));
         }
         uff++;
     }
@@ -125,7 +126,69 @@ public class RangedSpellScript : MonoBehaviour
         Debug.Log(das.effects[uff]);
         foreach(GameObject obj in getroffen)
         {
-            obj.SendMessage("MagicHit",new MagicHit(strength/5,strength/5,"fire","burn"));
+            obj.SendMessage("MagicHit",new MagicHit(strength/10,strength/10,"fire","burn"));
+        }
+        uff++;
+    }
+    //Effects that do stuff with poison
+    public void Contaminate(int strength)
+    {
+        foreach (GameObject obj in getroffen)
+        {
+            obj.SendMessage("MagicHit",new MagicHit(0,strength/3,"poison","sting"));
+        }
+        uff++;
+    }
+    public void Poisonblast(int strength)
+    {
+        foreach(GameObject obj in getroffen)
+        {
+            obj.SendMessage("MagicHit",new MagicHit(strength/5,strength/5,"poison","sting"));
+        }
+        uff++;
+    }
+    public void ToxinCloud(int strength)
+    {
+        col.size = new Vector2(strength/15,strength/15);
+        anni.SetInteger("spell",2);
+        das.effects[uff] = "Toxinclouddamage";
+    }
+    public void Toxinclouddamage(int strength)
+    {
+        foreach(GameObject obj in getroffen)
+        {
+            obj.SendMessage("MagicHit",new MagicHit(strength/10,strength/10,"fire","burn"));
+        }
+        uff++;
+    }
+    //Effects that do stuff with ice
+    public void Freeze(int strength)
+    {
+        foreach (GameObject obj in getroffen)
+        {
+            obj.SendMessage("MagicHit",new MagicHit(0,strength/3,"ice","cold"));
+        }
+        uff++;
+    }
+    public void Icebolt(int strength)
+    {
+        foreach(GameObject obj in getroffen)
+        {
+            obj.SendMessage("MagicHit",new MagicHit(strength/5,strength/5,"freeze","cold"));
+        }
+        uff++;
+    }
+    public void Icespikes(int strength)
+    {
+        col.size = new Vector2(strength/15,strength/15);
+        anni.SetInteger("spell",2);
+        das.effects[uff] = "Icespikesdamage";
+    }
+    public void Icespikesdamage(int strength)
+    {
+        foreach(GameObject obj in getroffen)
+        {
+            obj.SendMessage("MagicHit",new MagicHit(strength/10,strength/10,"freeze","cold"));
         }
         uff++;
     }
