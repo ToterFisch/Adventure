@@ -55,11 +55,12 @@ public class RangedSpellScript : MonoBehaviour
         }
         if (charged == false)
         {
-            if (uff > das.effects.Count-1 || das.effects[uff] == "")
+            if (uff >= das.effects.Count || das.effects[uff] == "")
             {
                 if (uff != 3000)
                 {
                     StartCoroutine("Delete");
+                    Debug.Log("Deleting");
                     uff = 3000;
                 }
                 

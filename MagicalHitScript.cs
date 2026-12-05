@@ -20,7 +20,7 @@ public class MagicalHitScript : MonoBehaviour
     public float timer;
     public int timecounter;
     public Dictionary<string, int> dick = new Dictionary<string, int>{{"fire",0},{"poison",0},{"ice",0}};
-    public Dictionary<string, int> dicktimes = new Dictionary<string, int>{{"fire",0},{"poison",0},{"ice",0}};
+    public Dictionary<string, int> dicktimes = new Dictionary<string, int>{{"fire",5},{"poison",5},{"ice",5}};
     public Dictionary<int, string> getnames = new Dictionary<int, string>{{0,"fire"},{1,"poison"},{2,"ice"}};
     public float speedbefore;
     public float speed;
@@ -49,11 +49,15 @@ public class MagicalHitScript : MonoBehaviour
         }
         for (int i = 0; i< dick.Count; i++)
         {
+            //Debug.Log(getnames[i]+dick[getnames[i]]);
             if (dick[getnames[i]] > 0 && dicktimes[getnames[i]] == timecounter%(dicktimes[getnames[i]]+1))
             {
+                //Debug.Log(getnames[i]+dick[getnames[i]]);
                 this.gameObject.SendMessage(getnames[i]);
             }
         }
+        //Debug.Log((timecounter%(dicktimes[getnames[0]]+1))+getnames[0]);
+        
     }
     public void fire()
     {
@@ -79,8 +83,9 @@ public class MagicalHitScript : MonoBehaviour
     }
     public void MagicHit(RangedSpellScript.MagicHit hit)
     {
-        dick[hit.effect] += 1;
+        dick[hit.effect] += hit.value;
         this.gameObject.SendMessage("Hit",new swordattakskript.values(hit.damage,hit.schadensart));
+        
     }
     
 }
