@@ -156,8 +156,9 @@ public class tierscript : MonoBehaviour
         Debug.Log("firstMessagesend");
         multiplier1r.zugewiesen.SendMessage("GoHome");
         number1r.zugewiesen.SendMessage("GoHome");
-        sideeffect1r.zugewiesen.SendMessage("GoHome");
         number2r.zugewiesen.SendMessage("GoHome");
+        sideeffect1r.zugewiesen.SendMessage("GoHome");
+        
         sideeffect2r.zugewiesen.SendMessage("GoHome");
         number3r.zugewiesen.SendMessage("GoHome");
         sideeffect3r.zugewiesen.SendMessage("GoHome");

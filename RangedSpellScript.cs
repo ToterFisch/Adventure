@@ -55,7 +55,8 @@ public class RangedSpellScript : MonoBehaviour
         }
         if (charged == false)
         {
-            if (uff >= das.effects.Count || das.effects[uff] == "")
+            Debug.Log(das.effects[uff]);
+            if (uff >= das.effects.Count || das.effects[uff] == "" || das.effects[uff] == null)
             {
                 if (uff != 3000)
                 {
