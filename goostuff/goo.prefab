@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1335910051319517901}
   m_Layer: 7
   m_Name: GameObject
-  m_TagString: Untagged
+  m_TagString: dontmind
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

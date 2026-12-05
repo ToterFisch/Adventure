@@ -175,9 +175,10 @@ public class attackscript : MonoBehaviour
 
         direction.Normalize();
 
-        transform.position = player.position + direction * distanceFromPlayer;
+        transform.position = player.position + direction * distanceFromPlayer/2;
         GameObject spello = Instantiate(magic.RangedSpell,transform.position,transform.rotation);
-        
+        Debug.Log("casting spell");
+        spello.transform.Rotate(new Vector3(0,0,-90));
         spello.GetComponent<RangedSpellScript>().das = magic.spellpos;
     }
 }

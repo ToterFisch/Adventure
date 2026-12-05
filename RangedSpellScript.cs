@@ -55,17 +55,33 @@ public class RangedSpellScript : MonoBehaviour
         }
         if (charged == false)
         {
-            this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
+            if (uff > das.effects.Count-1 || das.effects[uff] == "")
+            {
+                if (uff != 3000)
+                {
+                    StartCoroutine("Delete");
+                    uff = 3000;
+                }
+                
+            }
+            else
+            {
+                this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
+            }
         }
     }
     public void OnTriggerEnter2D(Collider2D collision)
     {
-        getroffen.Add(collision.gameObject);
-        if(charged == true)
+        if (!collision.transform.CompareTag("Player")&& !collision.transform.CompareTag("dontmind"))
         {
-            this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
-            charged = false;   
+            getroffen.Add(collision.gameObject);
+            if(charged == true)
+            {
+                this.gameObject.SendMessage(das.effects[uff],das.strength[uff]);
+                charged = false;   
+            }
         }
+        
         
         
         /*for(int i = 0; i < das.effects.Count; i++)
@@ -110,5 +126,10 @@ public class RangedSpellScript : MonoBehaviour
             obj.SendMessage("MagicHit",new MagicHit(strength/5,strength/5,"fire","burn"));
         }
         uff++;
+    }
+    public IEnumerator Delete()
+    {
+        yield return new WaitForSeconds(0.5f);
+        Destroy(this.gameObject);
     }
 }

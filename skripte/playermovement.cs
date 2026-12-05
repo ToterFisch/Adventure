@@ -92,28 +92,28 @@ public class playermovement : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
-            //Debug.Log(currentspell);
+            Debug.Log(currentspell);
             if (currentspell != null)
             {
                 magicman.spellsequipped[0] = currentspell;
             }
             else
             {
-                //Debug.Log(currentspell+" inside");
+                Debug.Log(currentspell+" inside");
                 magicman.spellpos = magicman.spellsequipped[0];
                 magicman.spellposimage.sprite = magicman.spellpos.bild;
             }
         }
         if (Input.GetKeyDown(KeyCode.Alpha2))
         {
-            //Debug.Log(currentspell);
+            Debug.Log(currentspell);
             if (currentspell != null)
             {
                 magicman.spellsequipped[1] = currentspell;
             }
             else
             {
-                //Debug.Log(currentspell+" inside");
+                Debug.Log(currentspell+" inside");
                 magicman.spellpos = magicman.spellsequipped[1];
                 magicman.spellposimage.sprite = magicman.spellpos.bild;
             }
