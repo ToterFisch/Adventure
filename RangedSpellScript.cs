@@ -47,7 +47,6 @@ public class RangedSpellScript : MonoBehaviour
         {
             transform.Translate(Vector3.up * Time.deltaTime*speed);
         }
-        anni.SetInteger("spell",0);
         if (debug == true)
         {
             Sparkstorm(16);
@@ -55,13 +54,13 @@ public class RangedSpellScript : MonoBehaviour
         }
         if (charged == false)
         {
-            Debug.Log(das.effects[uff]);
+            
             if (uff >= das.effects.Count || das.effects[uff] == "" || das.effects[uff] == null)
             {
                 if (uff != 3000)
                 {
                     StartCoroutine("Delete");
-                    Debug.Log("Deleting");
+                    Debug.Log("Deleting"+getroffen);
                     uff = 3000;
                 }
                 
@@ -151,6 +150,7 @@ public class RangedSpellScript : MonoBehaviour
     {
         col.size = new Vector2(strength/15,strength/15);
         anni.SetInteger("spell",2);
+        this.transform.rotation = Quaternion.Euler(0f,0f,0f);
         das.effects[uff] = "Toxinclouddamage";
     }
     public void Toxinclouddamage(int strength)
@@ -174,7 +174,7 @@ public class RangedSpellScript : MonoBehaviour
     {
         foreach(GameObject obj in getroffen)
         {
-            obj.SendMessage("MagicHit",new MagicHit(strength/5,strength/5,"freeze","cold"));
+            obj.SendMessage("MagicHit",new MagicHit(strength/5,strength/5,"ice","cold"));
         }
         uff++;
     }
@@ -183,12 +183,14 @@ public class RangedSpellScript : MonoBehaviour
         col.size = new Vector2(strength/15,strength/15);
         anni.SetInteger("spell",2);
         das.effects[uff] = "Icespikesdamage";
+        this.transform.rotation = Quaternion.Euler(0f,0f,0f);
+        
     }
     public void Icespikesdamage(int strength)
     {
         foreach(GameObject obj in getroffen)
         {
-            obj.SendMessage("MagicHit",new MagicHit(strength/10,strength/10,"freeze","cold"));
+            obj.SendMessage("MagicHit",new MagicHit(strength/10,strength/10,"ice","cold"));
         }
         uff++;
     }

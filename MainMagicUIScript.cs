@@ -37,6 +37,36 @@ public class MainMagicUIScript : MonoBehaviour
             this.description = description;
             this.bild = bild;
         }
+        public List<string> Effects
+        {
+            get
+            {
+                return effects;
+            }
+            set
+            {
+                effects = value;
+            }
+        }
+        public List<int> Strength
+        {
+            get
+            {
+                return strength;
+            }
+            set
+            {
+                strength = value;
+            }
+        }
+        /*public List<string> GetEffects()
+        {
+            return effects;
+        }
+        public List<int> GetStrength()
+        {
+            return strength;
+        }*/
     }
     public List<Spell> spellsowned = new List<Spell>();
     public Spell[] spellsequipped = new Spell[5];

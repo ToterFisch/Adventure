@@ -179,6 +179,9 @@ public class attackscript : MonoBehaviour
         GameObject spello = Instantiate(magic.RangedSpell,transform.position,transform.rotation);
         Debug.Log("casting spell");
         spello.transform.Rotate(new Vector3(0,0,-90));
-        spello.GetComponent<RangedSpellScript>().das = magic.spellpos;
+        spello.GetComponent<RangedSpellScript>().das = new MainMagicUIScript.Spell(magic.spellpos.effects,magic.spellpos.strength,null,0f,0,null,null);
+        spello.GetComponent<RangedSpellScript>().das.effects = magic.spellpos.Effects;
+        spello.GetComponent<RangedSpellScript>().das.strength = magic.spellpos.Strength;
+
     }
 }

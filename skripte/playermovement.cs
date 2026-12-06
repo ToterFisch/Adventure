@@ -173,9 +173,11 @@ public class playermovement : MonoBehaviour
         }
         if (Input.GetKeyDown(KeyCode.Q))
         {
+            if(magicman.spellpos.name != ""){
             if (uiopen == null && magicman.spellpos != null)
             {
                 attack.Q();
+            }
             }
         }
     }
