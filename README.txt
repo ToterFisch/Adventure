@@ -12,7 +12,10 @@ After that you can look into the living house to watch Victor do food stuff. acc
 Also you can plant stuff now ask Fungal for more information. 
 You can press C now to open the spel inventory. If you press the only button you open the spell build ui. Here you can drag and drop effects and numbers to 
 corresponding positions to build new spells. You can name and describe them and then "export" by pressing save. If you ow go back to the other menu you will
-see your spell there. (dont try to mess with it its really buggy, also dont move your cursor to fast or you brake the drag and drop)
+see your spell there. (dont try to mess with it its really buggy) You can then return to the main magic inventory to hover over the spell and press 1 trough 5 
+if you press the button again without hovering over the spell you  equip it into the active position. Outside of the inventory you can cast the active spell by pressing q.
+It can right now only hit the slimes in the right bottom outside room next to the portal.
+
 
 In the moment there sometimes is a dialogue bug where the tutorial npc always gives you the same answer no matter which choices you make. 
 I could "fix" that by tabbing in and out of the browser waiting and hovering over the choice before clicking.
