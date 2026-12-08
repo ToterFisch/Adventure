@@ -24,10 +24,12 @@ public class MagicalHitScript : MonoBehaviour
     public Dictionary<int, string> getnames = new Dictionary<int, string>{{0,"fire"},{1,"poison"},{2,"ice"}};
     public float speedbefore;
     public float speed;
+    public effectanimationsscript effects;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         speedbefore = 0;
+        effects.anna.SetInteger("effect",1);
     }
 
     // Update is called once per frame
@@ -49,11 +51,17 @@ public class MagicalHitScript : MonoBehaviour
         }
         for (int i = 0; i< dick.Count; i++)
         {
+            
             //Debug.Log(getnames[i]+dick[getnames[i]]);
             if (dick[getnames[i]] > 0 && dicktimes[getnames[i]] == timecounter%(dicktimes[getnames[i]]+1) && timer == 0) //the &&timer == 0 was missing 
             {
-                Debug.Log(getnames[i]+dick[getnames[i]]);
+                Debug.Log(getnames[i]+dick[getnames[i]]+" timer:"+timer);
                 this.gameObject.SendMessage(getnames[i]);
+            }
+            else if (dick[getnames[i]] <= 0 && dicktimes[getnames[i]] == timecounter%(dicktimes[getnames[i]]+1) && timer == 0)
+            {
+                Debug.Log(getnames[i]+dick[getnames[i]]+" timer:"+timer+"deinemudda");
+                effects.anna.SetInteger("effect",0);
             }
         }
         //Debug.Log((timecounter%(dicktimes[getnames[0]]+1))+getnames[0]);
@@ -63,12 +71,14 @@ public class MagicalHitScript : MonoBehaviour
     {
         this.gameObject.SendMessage("Hit",new swordattakskript.values(dick["fire"],"burn"));
         dick["fire"] = dick["fire"]/2;
-        Debug.Log("fire" + dick["fire"]);
+        effects.anna.SetInteger("effect",2);
+        Debug.Log("fire" + dick["fire"]+"anna"+effects.anna.GetInteger("effect"));
     }
     public void poison()
     {
         this.gameObject.SendMessage("Hit",new swordattakskript.values(leben/5,"poison"));
         dick["poison"] --;
+        effects.anna.SetInteger("effect",3);
     }
     public void ice()
     {
@@ -79,7 +89,7 @@ public class MagicalHitScript : MonoBehaviour
             speedbefore = speed;
             speed = speed/2;
         }
-        
+        effects.anna.SetInteger("effect",1);
         dick["ice"] --;
     }
     public void MagicHit(RangedSpellScript.MagicHit hit)

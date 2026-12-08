@@ -195,8 +195,9 @@ public class victortalkingscript : MonoBehaviour
             while (this.transform.position != wostehen[i])
             {
                 yield return new WaitForSeconds(1f);
+                einsatz = 40001;
             } 
-            
+            einsatz = 400;
             int ran = Random.Range(0,4);
             detailsup.SetTile(detailsup.WorldToCell(tisch[t]),null);
             t++;
